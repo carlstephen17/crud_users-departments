@@ -56,6 +56,9 @@ function Read() {
             <div className="user-details-group">
                 <strong>Phone:</strong> <span>{user.phone}</span>
             </div>
+            <div className="user-details-group">
+                <strong>Department:</strong> <span>{user.department}</span>
+            </div>
 
             <div className="read-actions">
                 <Link to="/" className="btn-back"><IoArrowBackCircleSharp /></Link>
